@@ -13,6 +13,7 @@
     - [TD 2 — Dérivation, convexité et optimisation](/assets/teaching/sciences-po/semester/td2-derivation-convexity.pdf)
     - [TD 3 — Fonctions de plusieurs variables et optimisation](/assets/teaching/sciences-po/semester/td3-multivariable-optimization.pdf)
     - [TD 4 — Mesures d’inégalités](/assets/teaching/sciences-po/semester/td4-inequality-measures.pdf)
+    - [TD 5 — Révision](/assets/teaching/sciences-po/semester/td5-review.pdf)
 - **École Polytechnique — Algorithms for Discrete Mathematics (APM_2F005_EP).** Practical sessions. Course materials are available on [Moodle IP Paris](https://moodle.ip-paris.fr/).
 - **École Polytechnique — Aléatoire (APM_3X061_EP).** Tutoring.
 
