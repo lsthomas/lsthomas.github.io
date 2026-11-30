@@ -1,5 +1,10 @@
 main:
 
+  - title: "Dynamical paths in high-dimensional landscapes via optimal control theory"
+    authors: Thomas Louis-Sarrola, Valentina Ros, Pierfrancesco Urbani.
+    pdf: https://arxiv.org/abs/2611.36284
+    notes: arXiv preprint arXiv:2611.36284 (2026)
+
   - title: "Fragile vs robust Multiple Equilibria phases in generalized Lotka-Volterra model with non-reciprocal interactions "
     authors: Thomas Louis-Sarrola, Valentina Ros.
     #conference_short: MICCAI
