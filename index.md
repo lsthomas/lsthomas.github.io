@@ -2,10 +2,23 @@
 layout: homepage
 ---
 
-<div style="margin: 2em 0;">
-  <img src="/assets/cezanne.jpg"
-       alt="Mont Sainte-Victoire by Cézanne"
-       style="width: 100%; height: auto; display: block;">
+<style>
+  .paintings { display: flex; gap: 0.75em; margin: 2em 0; align-items: flex-start; }
+  .paintings figure { margin: 0; min-width: 0; }
+  .paintings img { width: 100%; height: auto; display: block; }
+  .paintings figcaption { font-size: 0.75em; opacity: 0.7; margin-top: 0.4em; line-height: 1.3; }
+  @media (max-width: 600px) { .paintings { flex-direction: column; } }
+</style>
+
+<div class="paintings">
+  <figure style="flex: 2.04 1 0;">
+    <img src="/assets/cezanne.jpg" alt="Mont Sainte-Victoire avec grand pin, Paul Cézanne">
+    <figcaption>Paul Cézanne, <em>Mont Sainte-Victoire avec grand pin</em></figcaption>
+  </figure>
+  <figure style="flex: 1.26 1 0;">
+    <img src="/assets/camoin.jpg" alt="Les Calanques de Piana, Corse, Charles Camoin">
+    <figcaption>Charles Camoin, <em>Les Calanques de Piana, Corse</em></figcaption>
+  </figure>
 </div>
 
 ## About Me
