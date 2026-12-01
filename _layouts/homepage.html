@@ -119,5 +119,9 @@
       ga('send', 'pageview');
     </script>
     {% endif %}
+    {% if site.goatcounter %}
+    <script data-goatcounter="https://{{ site.goatcounter }}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+    <script src="{{ "/assets/js/goatcounter-clicks.js" | relative_url }}"></script>
+    {% endif %}
   </body>
 </html>
