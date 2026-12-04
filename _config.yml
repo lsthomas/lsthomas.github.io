@@ -6,9 +6,22 @@ email: thomas.louis-sarrola (at) universite-paris-saclay.fr
 
 # Search Engine Optimization (SEO)
 # The following information is used to improve the website traffic from search engines, e.g., Google.
-keywords: minimal light
-description: The Minimal Light is a simple and elegant jekyll theme for academic personal homepage.
-canonical: https://lsthomas.github.io
+keywords: Thomas Louis-Sarrola, LPTMS, Université Paris-Saclay, statistical physics, disordered systems, high-dimensional dynamics, Lotka-Volterra, ecosystems, optimal control, machine learning, PhD
+description: Thomas Louis-Sarrola, PhD student in statistical physics at LPTMS (Université Paris-Saclay), working on disordered systems, high-dimensional dynamics, ecosystems and machine learning. Publications, teaching and CV.
+canonical: https://lsthomas.github.io/
+url: https://lsthomas.github.io
+lang: en
+author_name: Thomas Louis-Sarrola
+affiliation_link: https://www.lptms.universite-paris-saclay.fr/
+
+# Google Search Console: paste the "content" value of the HTML-tag verification here.
+google_site_verification: r3NzNqXvaPeXVjylbh-TQyEd8E7pqQcWODgbLLACVfg
+# Bing Webmaster Tools: paste the "content" value of the msvalidate.01 meta tag here.
+# bing_site_verification: xxxxxxxx
+
+# Generates /sitemap.xml automatically (supported natively by GitHub Pages)
+plugins:
+  - jekyll-sitemap
 
 # Links 
 # If you don't need one of them, you may delete the corresponding line.

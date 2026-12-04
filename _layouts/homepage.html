@@ -13,6 +13,55 @@
     {% if site.canonical %}
     <link rel="canonical" href="{{ site.canonical }}"/>
     {% endif %}
+    <meta name="author" content="{{ site.author_name | default: site.title }}">
+    <meta name="robots" content="index, follow">
+    {% if site.google_site_verification %}
+    <meta name="google-site-verification" content="{{ site.google_site_verification }}">
+    {% endif %}
+    {% if site.bing_site_verification %}
+    <meta name="msvalidate.01" content="{{ site.bing_site_verification }}">
+    {% endif %}
+
+    <!-- Open Graph / social previews -->
+    <meta property="og:type" content="profile">
+    <meta property="og:title" content="{{ site.author_name | default: site.title }}">
+    <meta property="og:description" content="{{ site.description }}">
+    <meta property="og:url" content="{{ site.canonical }}">
+    <meta property="og:image" content="{{ site.url }}/assets/img/avatar.jpeg">
+    <meta property="profile:first_name" content="Thomas">
+    <meta property="profile:last_name" content="Louis-Sarrola">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="{{ site.author_name | default: site.title }}">
+    <meta name="twitter:description" content="{{ site.description }}">
+    <meta name="twitter:image" content="{{ site.url }}/assets/img/avatar.jpeg">
+
+    <!-- Structured data: lets Google identify this page as Thomas Louis-Sarrola's profile -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfilePage",
+      "url": "{{ site.canonical }}",
+      "mainEntity": {
+        "@type": "Person",
+        "name": "{{ site.author_name }}",
+        "jobTitle": "{{ site.position }}",
+        "url": "{{ site.canonical }}",
+        "image": "{{ site.url }}/assets/img/avatar.jpeg",
+        "affiliation": {
+          "@type": "Organization",
+          "name": "{{ site.affiliation }}",
+          "url": "{{ site.affiliation_link }}",
+          "parentOrganization": { "@type": "CollegeOrUniversity", "name": "Université Paris-Saclay" }
+        },
+        "knowsAbout": ["Statistical physics", "Disordered systems", "High-dimensional dynamics", "Theoretical ecology", "Machine learning"],
+        {%- assign same_as = "" | split: "" -%}
+        {%- if site.github_link %}{% assign same_as = same_as | push: site.github_link %}{% endif -%}
+        {%- if site.linkedin %}{% assign same_as = same_as | push: site.linkedin %}{% endif -%}
+        {%- if site.google_scholar %}{% assign same_as = same_as | push: site.google_scholar %}{% endif %}
+        "sameAs": {{ same_as | jsonify }}
+      }
+    }
+    </script>
 
     <link rel="icon" media="(prefers-color-scheme:dark)" href="{{ site.favicon_dark }}" type="image/png" />
     <link rel="icon" media="(prefers-color-scheme:light)" href="{{ site.favicon }}" type="image/png" />
@@ -40,7 +89,7 @@
       <header>
         
         {% if site.avatar %}
-        <a class="image avatar"><img src="{{ site.avatar }}" alt="avatar" /></a>
+        <a class="image avatar"><img src="{{ site.avatar }}" alt="{{ site.author_name | default: site.title }}" /></a>
         {% endif %}
 
         <h1>{{ site.title }}</h1>
